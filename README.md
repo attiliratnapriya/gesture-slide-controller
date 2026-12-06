@@ -1,4 +1,4 @@
-# Gesture-Controlled Presentation Assistant
+# gesture-slide-controller
 
 Control PowerPoint, Google Slides, or PDF presentations hands-free using real-time webcam hand-landmark tracking with **OpenCV**, **MediaPipe HandLandmarker**, and **PyAutoGUI**.
 
@@ -9,7 +9,7 @@ The project is organized in three progressive stages—from raw 21-landmark dete
 ## Project Structure
 
 ```text
-Presentation/
+gesture-slide-controller/
 ├── stage1_landmarks.py   # Stage 1: Webcam capture, mirroring, 21 hand landmarks, FPS
 ├── stage2_gestures.py    # Stage 2: Finger-state classifier, 5-frame stability & 1.2s cooldown HUD
 ├── main.py               # Stage 3 (Production): Directional swipe slide control via PyAutoGUI
@@ -57,7 +57,7 @@ Presentation/
 1. **Clone the repository:**
    ```bash
    git clone <your-repo-url>
-   cd Presentation
+   cd gesture-slide-controller
    ```
 
 2. **Create and activate a virtual environment (recommended):**
